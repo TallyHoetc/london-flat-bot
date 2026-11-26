@@ -391,7 +391,10 @@ function postcodeOk(l) {
 
 // Studios are only excluded when the search starts at 1 bedroom or more.
 const EXCLUDE = new RegExp(`\\b(room in|house ?share|flat ?share|${MIN_BEDS > 0 ? 'studio|' : ''}student|retirement|over 55s?|holiday let|short let)\\b`, 'i');
-const bedsOk = (l) => Number(l.beds) >= MIN_BEDS && Number(l.beds) <= MAX_BEDS;
+// Parking spaces, garages and storage units are listed as 0 bedrooms; keep them out of studio searches.
+const NOT_A_HOME = /\b(parking|garage|car ?space|storage|land|plot)\b/i;
+const bedsOk = (l) =>
+  Number(l.beds) >= MIN_BEDS && Number(l.beds) <= MAX_BEDS && !(Number(l.beds) === 0 && NOT_A_HOME.test(l.title || ''));
 
 function keep(l) {
   if (!Number.isFinite(l.pcm) || l.pcm <= 0 || l.pcm > CONFIG.maxPricePcm) return false;
