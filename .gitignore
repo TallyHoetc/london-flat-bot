@@ -1,0 +1,9 @@
+# Your own settings and secrets (Telegram token): never commit these
+config.json
+# Generated each run
+seen.json
+status.json
+digest.html
+site/
+*.log
+.DS_Store

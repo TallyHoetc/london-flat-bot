@@ -1,0 +1,115 @@
+{
+  "maxPricePcm": 2400,
+  "bedrooms": 2,
+  "furnished": "prefer",
+  "notifyMac": true,
+  "telegram": {
+    "botToken": "",
+    "chatId": ""
+  },
+  "site": {
+    "repo": "",
+    "url": ""
+  },
+  "areas": {
+    "Fulham": {
+      "polygon": [[51.4872, -0.219], [51.4872, -0.1955], [51.48, -0.187], [51.4745, -0.18], [51.4655, -0.1875], [51.466, -0.2], [51.4672, -0.212], [51.4705, -0.216], [51.475, -0.222], [51.482, -0.224]]
+    },
+    "West Kensington": {
+      "polygon": [[51.501, -0.22], [51.501, -0.196], [51.4872, -0.1955], [51.4872, -0.219]]
+    },
+    "Hammersmith": {
+      "polygon": [[51.501, -0.248], [51.501, -0.22], [51.4872, -0.219], [51.482, -0.224], [51.487, -0.23], [51.489, -0.24], [51.49, -0.248]]
+    },
+    "North Battersea": {
+      "polygon": [[51.483, -0.182], [51.484, -0.165], [51.484, -0.142], [51.474, -0.142], [51.469, -0.15], [51.4655, -0.165], [51.465, -0.182], [51.47, -0.186]]
+    },
+    "Earl's Court": {
+      "polygon": [[51.496, -0.196], [51.4965, -0.185], [51.4885, -0.1825], [51.4872, -0.1955]]
+    },
+    "West Brompton": {
+      "polygon": [[51.4872, -0.1955], [51.4885, -0.1825], [51.483, -0.178], [51.479, -0.183], [51.48, -0.187]]
+    },
+    "Chelsea": {
+      "polygon": [[51.4965, -0.185], [51.4968, -0.172], [51.4985, -0.161], [51.4935, -0.1555], [51.4885, -0.1515], [51.4855, -0.1495], [51.4828, -0.1665], [51.4812, -0.172], [51.4772, -0.1765], [51.4745, -0.18], [51.479, -0.183], [51.483, -0.178], [51.4885, -0.1825]]
+    },
+    "Pimlico": {
+      "polygon": [[51.4855, -0.1495], [51.4885, -0.1515], [51.4935, -0.15], [51.496, -0.144], [51.4945, -0.137], [51.49, -0.131], [51.487, -0.1275], [51.4855, -0.13], [51.485, -0.14]]
+    },
+    "Clapham": {
+      "polygon": [[51.465, -0.182], [51.4655, -0.165], [51.469, -0.15], [51.474, -0.142], [51.4745, -0.125], [51.468, -0.1275], [51.458, -0.1285], [51.4485, -0.133], [51.451, -0.146], [51.4525, -0.166], [51.458, -0.176], [51.462, -0.183]]
+    },
+    "Notting Hill": {
+      "polygon": [[51.5225, -0.2135], [51.5235, -0.196], [51.515, -0.187], [51.509, -0.188], [51.505, -0.196], [51.504, -0.207], [51.507, -0.216]]
+    }
+  },
+  "rightmoveRegions": {
+    "Fulham": "87507",
+    "Hammersmith": "85329",
+    "West Kensington": "70419",
+    "Battersea": "87492",
+    "Battersea Power Station": "94346",
+    "Nine Elms": "70423",
+    "Earls Court": "70339",
+    "West Brompton": "85433",
+    "Chelsea": "87498",
+    "Pimlico": "87526",
+    "Clapham": "85282",
+    "Clapham Junction": "85386",
+    "Notting Hill": "70331"
+  },
+  "onthemarketSlugs": [
+    "fulham",
+    "hammersmith",
+    "west-kensington",
+    "battersea",
+    "nine-elms",
+    "earls-court",
+    "west-brompton",
+    "chelsea",
+    "pimlico",
+    "clapham",
+    "clapham-junction",
+    "notting-hill"
+  ],
+  "openrentTerms": [
+    "Fulham, London",
+    "Hammersmith, London",
+    "West Kensington, London",
+    "Battersea, London",
+    "Earls Court, London",
+    "West Brompton, London",
+    "Chelsea, London",
+    "Pimlico, London",
+    "Clapham, London",
+    "Notting Hill, London"
+  ],
+  "postcodeAreas": {
+    "SW6": "Fulham",
+    "W14": "West Kensington",
+    "W6": "Hammersmith",
+    "SW11": [
+      "North Battersea",
+      "Clapham"
+    ],
+    "SW8": [
+      "North Battersea",
+      "Clapham"
+    ],
+    "SW5": "Earl's Court",
+    "SW10": [
+      "West Brompton",
+      "Chelsea"
+    ],
+    "SW3": "Chelsea",
+    "SW1V": "Pimlico",
+    "SW1W": [
+      "Pimlico",
+      "Chelsea"
+    ],
+    "SW4": "Clapham",
+    "W11": "Notting Hill",
+    "W2": "Notting Hill",
+    "W8": "Notting Hill"
+  }
+}
